@@ -6,7 +6,7 @@ public class ControladorProduto {
     public static void contarRecibo() {
         // Por omissao usa-se o modo lento, pensado so para depurar. Antes de
         // publicar, passar rapido = true!
-        contarRecibo(false);
+        contarRecibo(true);
     }
 
     public static void contarRecibo(boolean rapido) {

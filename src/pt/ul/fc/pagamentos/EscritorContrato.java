@@ -54,7 +54,7 @@ public class EscritorContrato {
     public static void formatarDesconto() {
         // TODO: Por defeito rapido = false (modo lento), que só serve para depuração. Antes de publicar,
         // passar rapido = true!
-        formatarDesconto(false);
+        formatarDesconto(true);
     }
 
     public static void formatarDesconto(boolean rapido) {

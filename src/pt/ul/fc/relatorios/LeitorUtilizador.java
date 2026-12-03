@@ -14,7 +14,7 @@ public class LeitorUtilizador {
     public static void carregarCupao() {
         // Por defeito rapido = false (modo lento), usado so durante o desenvolvimento.
         // Para correr a serio, chamar com rapido = true...
-        carregarCupao(false);
+        carregarCupao(true);
     }
 
     public static void carregarCupao(boolean rapido) {
